@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+alerts.json
+archives.json
+certs/
+logs/

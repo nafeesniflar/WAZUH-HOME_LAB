@@ -1,0 +1,3 @@
+<syscheck>
+  <directories check_all="yes" realtime="yes">/etc/wazuh-telemetry-lab/policies</directories>
+</syscheck>
